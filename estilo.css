@@ -1,0 +1,22 @@
+:root{--verde:#0f6e56;--tinta:#1d2421;--gris:#5b6662;--fondo:#f6f8f7;--borde:#dfe6e3}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.6}
+header{background:#fff;border-bottom:1px solid var(--borde)}
+.cont{max-width:760px;margin:0 auto;padding:0 20px}
+.barra{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--tinta);text-decoration:none}
+.cruz{width:28px;height:28px;border-radius:6px;background:var(--verde);position:relative}
+.cruz:before,.cruz:after{content:"";position:absolute;background:#fff;border-radius:1px}
+.cruz:before{left:12px;top:6px;width:4px;height:16px}.cruz:after{left:6px;top:12px;width:16px;height:4px}
+nav a{color:var(--gris);text-decoration:none;margin-left:18px;font-size:15px}
+nav a:hover{color:var(--verde)}
+main{padding:48px 0 64px}
+h1{font-size:30px;line-height:1.25;margin:0 0 12px}
+h2{font-size:19px;margin:32px 0 8px}
+p,li{color:#323b37}
+.lead{font-size:18px;color:var(--gris);margin-bottom:32px}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:28px 0}
+.tarjeta{background:#fff;border:1px solid var(--borde);border-radius:10px;padding:18px}
+.tarjeta b{display:block;margin-bottom:4px}
+.tarjeta span{color:var(--gris);font-size:14px}
+footer{border-top:1px solid var(--borde);color:var(--gris);font-size:13px;padding:20px 0}
